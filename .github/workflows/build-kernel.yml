@@ -10,23 +10,9 @@ on:
         - 'lancelot'
         - 'merlin'
         - 'selene'
-      build_ksun:
-        description: 'Build KernelSU-Next A13+'
-        required: true
-        default: true
-        type: boolean
-      build_ksun_old:
-        description: 'Build KernelSU-Next A11+'
-        required: true
-        default: true
-        type: boolean
+
       build_xxksu:
         description: 'Build xxksu A13+'
-        required: true
-        default: true
-        type: boolean
-      build_xxksu_old:
-        description: 'Build xxksu A11+'
         required: true
         default: true
         type: boolean
